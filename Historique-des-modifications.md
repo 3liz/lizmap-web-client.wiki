@@ -49,4 +49,4 @@ Bugs
 
 
 Toutes les modifications du code sont consultables ici : 
-https://github.com/3liz/lizCarte-web-client/compare/2.8.1...2.9.0
+https://github.com/3liz/lizmap-web-client/compare/2.8.1...2.9.0
