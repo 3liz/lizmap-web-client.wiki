@@ -1,1 +1,1 @@
-* [Versions about Lizmap Web Client and tools](https://github.com/3liz/lizmap-web-client/wiki/Versions)
+* [Versions](https://github.com/3liz/lizmap-web-client/wiki/Versions) to use when using Lizmap
