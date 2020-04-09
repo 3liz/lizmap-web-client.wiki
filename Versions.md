@@ -20,6 +20,10 @@ We recommend using QGIS Server LTR. You can follow the [QGIS Release schedule](h
 | 3.3    | 2.X                  | 3.4                 |
 | 3.4    | 2.X                  | 3.10                |
 
+## PostgreSQL
+
+PostgreSQL 12.0 broke QGIS 3.4 and old versions of Lizmap.
+
 ## Web browsers
 
 | Lizmap |  IE    |
@@ -28,7 +32,3 @@ We recommend using QGIS Server LTR. You can follow the [QGIS Release schedule](h
 | 3.2    | IE 11  |
 | 3.3    | IE 11  |
 | 3.4    | No     |
-
-## PostgreSQL
-
-PostgreSQL 12.0 broke QGIS 3.4 and old versions of Lizmap.
