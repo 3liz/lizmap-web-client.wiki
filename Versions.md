@@ -22,7 +22,8 @@ We recommend using QGIS Server LTR. You can follow the [QGIS Release schedule](h
 
 ## PostgreSQL
 
-PostgreSQL 12.0 broke QGIS 3.4 and old versions of Lizmap.
+PostgreSQL 12.0 broke QGIS 3.4, you should use at least 3.10.
+Lizmap 3.3.5 and 3.2.11 are working with PostgreSQL 12.
 
 ## Web browsers
 
