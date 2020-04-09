@@ -1,1 +1,0 @@
-* [Versions](https://github.com/3liz/lizmap-web-client/wiki/Versions) to use when using Lizmap
