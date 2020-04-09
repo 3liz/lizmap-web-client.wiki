@@ -18,7 +18,7 @@ We recommend using QGIS Server LTR. You can follow the [QGIS Release schedule](h
 | 3.1    | 2.X                  | 2.18                |
 | 3.2    | 2.X                  | 2.18 (3.4 partially)|
 | 3.3    | 2.X                  | 3.4                 |
-| 3.4    | 2.X                  | 3.10                |
+| 3.4    | 2.X                  | 3.4                 |
 
 ## PostgreSQL
 
