@@ -1,0 +1,1 @@
+* [Versions about Lizmap Web Client and tools](https://github.com/3liz/lizmap-web-client/wiki/Versions)
