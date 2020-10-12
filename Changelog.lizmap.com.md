@@ -15,5 +15,8 @@ If we are using http://changelog.lizmap.com with automatic harvesting :
 * In the list of closed PR : https://github.com/3liz/lizmap-web-client/pulls?q=is%3Apr+is%3Aclosed+base%3Amaster
 * Add the `changelog` label when needed
 * Check the content is nicely formatted
-* Go in the a specific version of LWC, harvest from GitHub with label `changelog` into the category `General`
-* Visit https://github.com/3liz/lizmap-web-client/issues?q=label%3Achangelog+is%3Aclosed and change the label for all from `changelog` to `changelog-harvested`
+* On http://changelog.lizmap.com
+  * Go in the a specific version of LWC
+  * Click on the GitHub cat at the top to harvest from GitHub
+  * Choose label `changelog`, state `Closed` and the category `General`
+* Visit https://github.com/3liz/lizmap-web-client/issues?q=label%3Achangelog+is%3Aclosed and change the label for all from `changelog` to `changelog-harvested` or it will be harvested again the next time
