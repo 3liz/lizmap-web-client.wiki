@@ -1,13 +1,16 @@
-http://changelog.lizmap.com is a nice project to showoff some new features, base on the [prj.app](https://github.com/kartoza/prj.app) project.
+## Intro
+
+http://changelog.lizmap.com is a nice project to show off some new features, base on the [prj.app](https://github.com/kartoza/prj.app) project.
 This project is used as well by QGIS : https://changelog.qgis.org
 
+## Tips
 
-If we are using http//changelog.lizmap.com with automatic harvesting : 
+If we are using http://changelog.lizmap.com with automatic harvesting : 
 
 * Nice to read how to format a changelog entry : https://github.com/qgis/QGIS/wiki/Changelog-Workflows#conventions-for-changelog-entries
 * From https://github.com/qgis/QGIS/wiki/Changelog-Workflows
 
-Workflow : 
+## Workflow 
 
 * In the list of closed PR : https://github.com/3liz/lizmap-web-client/pulls?q=is%3Apr+is%3Aclosed+base%3Amaster
 * Add the `changelog` label when needed
