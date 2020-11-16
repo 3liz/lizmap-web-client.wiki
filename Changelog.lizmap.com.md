@@ -19,4 +19,3 @@ If we are using http://changelog.lizmap.com with automatic harvesting :
   * Go in the a specific version of LWC
   * Click on the GitHub cat at the top to harvest from GitHub
   * Choose label `changelog`, state `Closed` and the category `General`
-* Visit https://github.com/3liz/lizmap-web-client/issues?q=label%3Achangelog+is%3Aclosed and change the label for all from `changelog` to `changelog-harvested` or it will be harvested again the next time
