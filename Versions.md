@@ -5,7 +5,7 @@
 | Lizmap | Maintained   | Released     | End of life|
 |--------|--------------| -------------|------------|
 | 3.1    | No           | 07 March 2017|14 May 2019 |
-| 3.2    | Yes          | 19 Nov 2018  |            |
+| 3.2    | Yes          | 19 Nov 2018  |07 Dec 2020 |
 | 3.3    | Yes          | 2 Sep 2019   |            |
 | 3.4    | Next version |              |            |
 
