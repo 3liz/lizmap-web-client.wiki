@@ -13,6 +13,8 @@
 
 We recommend using QGIS Server LTR. You can follow the [QGIS Release schedule](https://www.qgis.org/en/site/getinvolved/development/roadmap.html#release-schedule).
 
+We recommend **strongly** to use the same version on the server **and** on the desktop. QGIS Server will read your QGS file and obviously can't read a file made a newer version of QGIS Desktop.
+
 | Lizmap | QGIS Server minimum  | QGIS Server maximum |
 |--------|----------------------|---------------------|
 | 3.1    | 2.X                  | 2.18                |
