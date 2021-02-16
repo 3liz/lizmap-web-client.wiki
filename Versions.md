@@ -16,13 +16,13 @@ We recommend using QGIS Server LTR. You can follow the [QGIS Release schedule](h
 
 We recommend **strongly** to use the same version on the server **and** on the desktop. QGIS Server will read your QGS file and obviously can't read a file made with a newer version of QGIS Desktop.
 
-| Lizmap | QGIS Server minimum  | QGIS Server maximum |
-|--------|----------------------|---------------------|
-| 3.1    | 2.X                  | 2.18                |
-| 3.2    | 2.X                  | 2.18 (3.4 partially)|
-| 3.3    | 2.X                  | < 3.16              |
-| 3.4    | 2.X                  | 3.X                 |
-| 3.5 ?  | 3.4 ?                | 3.X                 |
+| Lizmap | QGIS Server minimum  | QGIS Server maximum            |
+|--------|----------------------|--------------------------------|
+| 3.1    | 2.X                  | 2.18                           |
+| 3.2    | 2.X                  | 2.18 (3.4 partially)           |
+| 3.3    | 2.X                  | < 3.16 (error postgres if 3.16)|
+| 3.4    | 2.X                  | 3.X                            |
+| 3.5 ?  | 3.4 ?                | 3.X                            |
 
 ## PostgreSQL
 
