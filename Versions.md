@@ -8,7 +8,7 @@
 | 3.2    | No           | 19 Nov 2018  |07 Dec 2020 |
 | 3.3    | Yes          | 2 Sep 2019   |            |
 | 3.4    | Yes          | 18 Dec 2020  |            |
-| 3.5    | Next version | 27 Mai 2020  |            |
+| 3.5    | Next version | EOM May 2020  |            |
 
 ## QGIS Server
 
