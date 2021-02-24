@@ -1,4 +1,4 @@
-These are the things we would like a GSOC student to dabble with.
+These are the things we would like a GSOC student to dabble with. Get in touch with lhirlimann@3liz.com if interested.
 
 
 # Javascript refactoring in order to add code coverage.
