@@ -10,9 +10,9 @@
 | 3.4    | Yes          | 18 Dec 2020  |            |
 | 3.5    | Next version | EOM May 2020  |            |
 
-## QGIS Server
+## QGIS Server and Desktop
 
-We recommend using QGIS Server LTR. You can follow the [QGIS Release schedule](https://www.qgis.org/en/site/getinvolved/development/roadmap.html#release-schedule).
+We recommend using QGIS LTR version. You can follow the [QGIS Release schedule](https://www.qgis.org/en/site/getinvolved/development/roadmap.html#release-schedule).
 
 We recommend **strongly** to use the same version on the server **and** on the desktop. QGIS Server will read your QGS file and obviously can't read a file made with a newer version of QGIS Desktop.
 
