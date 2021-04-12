@@ -21,7 +21,7 @@ We recommend **strongly** to use the same version on the server **and** on the d
 | 3.1    | 2.X                  | 2.18                           |
 | 3.2    | 2.X                  | 2.18 (3.4 partially)           |
 | 3.3    | 2.X                  | < 3.16 (error postgres if 3.16)|
-| 3.4    | 2.X                  | 3.X                            |
+| 3.4    | 3.4 (Not tested with QGIS 2.X)| 3.X                  |
 | 3.5 ?  | 3.4 ?                | 3.X                            |
 
 ## PostgreSQL
