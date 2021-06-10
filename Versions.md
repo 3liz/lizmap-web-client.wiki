@@ -6,9 +6,9 @@
 |--------|--------------| -------------|------------|
 | 3.1    | No           | 07 March 2017|14 May 2019 |
 | 3.2    | No           | 19 Nov 2018  |07 Dec 2020 |
-| 3.3    | Yes          | 2 Sep 2019   |            |
+| 3.3    | Yes          | 2 Sep 2019   | June 2021  |
 | 3.4    | Yes          | 18 Dec 2020  |            |
-| 3.5    | Next version | EOM May 2020  |            |
+| 3.5    | Next version | EOM June 2020 |           |
 
 ## QGIS Server and Desktop
 
@@ -21,7 +21,7 @@ We **strongly** recommend to use the same version on the server **and** on the d
 | 3.1    | 2.X                  | 2.18                           |
 | 3.2    | 2.X                  | 2.18 (3.4 partially)           |
 | 3.3    | 2.X                  | < 3.16 (error postgres if 3.16)|
-| 3.4    | 3.4 (Not tested with QGIS 2.X)| 3.X                   |
+| 3.4    | 3.4                  | 3.16                           |
 | 3.5    | 3.10                 | 3.16                           |
 
 ## PostgreSQL
@@ -31,9 +31,12 @@ Lizmap 3.3.5 and 3.2.11 are working with PostgreSQL 12.
 
 ## Web browsers
 
+Lizmap is compatible with all evergreen browsers.
+Lizmap is no more compatible with Internet Explorer 11 since 3.4 version.
+
 | Lizmap |  IE    |
 |--------|--------|
 | 3.1    | IE 11  |
 | 3.2    | IE 11  |
 | 3.3    | IE 11  |
-| 3.4    | No     |
+| >=3.4  | No     |
