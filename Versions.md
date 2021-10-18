@@ -34,9 +34,14 @@ Lizmap 3.3.5 and 3.2.11 are working with PostgreSQL 12.
 Lizmap is compatible with all evergreen browsers.
 Lizmap is no more compatible with Internet Explorer 11 since 3.4 version.
 
-| Lizmap |  IE    |
-|--------|--------|
-| 3.1    | IE 11  |
-| 3.2    | IE 11  |
-| 3.3    | IE 11  |
-| >=3.4  | No     |
+
+List of minimal version of browser to use with Lizmap:
+
+| Lizmap |  IE             | Firefox | Chrome | Edge |
+|--------|-----------------|---------|--------|------|
+| 3.1    | IE 11           | ?       | ?      | ?    |
+| 3.2    | IE 11           | ?       | ?      | ?    |
+| 3.3    | IE 11           | ?       | ?      | ?    |
+| 3.4    | unsupported     | 63      | 54     | 79   |
+| 3.5    | unsupported     | 63 ?    | 54 ?   | 79 ? |
+
