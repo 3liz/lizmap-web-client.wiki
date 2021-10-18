@@ -42,6 +42,6 @@ List of minimal version of browser to use with Lizmap:
 | 3.1    | ?       | ?      | ?    | IE 11           | ?      |
 | 3.2    | ?       | ?      | ?    | IE 11           | ?      |
 | 3.3    | ?       | ?      | ?    | IE 11           | ?      |
-| 3.4    | 63      | 54     | 79   | unsupported     | ?      |
-| 3.5    | 63 ?    | 54 ?   | 79 ? | unsupported     | ?      |
+| 3.4    | 63      | 54     | 79   | unsupported     | 10.1   |
+| 3.5    | 63 ?    | 54 ?   | 79 ? | unsupported     | 10.1 ? |
 
