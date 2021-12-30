@@ -2,13 +2,14 @@
 
 ## Lizmap Web Client
 
-| Lizmap | Maintained   | Released     | End of life|
-|--------|--------------| -------------|------------|
-| 3.1    | No           | 07 March 2017|14 May 2019 |
-| 3.2    | No           | 19 Nov 2018  |07 Dec 2020 |
-| 3.3    | Yes          | 2 Sep 2019   | June 2021  |
-| 3.4    | Yes          | 18 Dec 2020  |            |
-| 3.5    | Next version | EOM June 2020 |           |
+| Lizmap | Maintained   | Released      | End of life  |
+|--------|--------------| --------------|--------------|
+| 3.1    | No           | 07 March 2017 | 14 May 2019  |
+| 3.2    | No           | 19 Nov 2018   | 07 Dec 2020  |
+| 3.3    | No           | 2 Sep 2019    | 17 June 2021 |
+| 3.4    | Yes          | 18 Dec 2020   |              |
+| 3.5    | Yes          | 15 Dec 2021   |              |
+| 3.6    | Next version | EOM June 2022 |              |
 
 ## QGIS Server and Desktop
 
@@ -23,11 +24,12 @@ We **strongly** recommend to use the same version on the server **and** on the d
 | 3.3    | 2.X                  | < 3.16 (error postgres if 3.16)|
 | 3.4    | 3.4                  | 3.16                           |
 | 3.5    | 3.16                 | 3.22                           |
+| 3.6    | 3.16                 |                                |
 
 ## PostgreSQL
 
 PostgreSQL 12.0 broke QGIS 3.4, you should use at least 3.10.
-Lizmap 3.3.5 and 3.2.11 are working with PostgreSQL 12.
+Lizmap 3.3.5 and 3.2.11 are working with PostgreSQL 13.
 
 ## Web browsers
 
@@ -37,11 +39,12 @@ Lizmap is no more compatible with Internet Explorer 11 since 3.4 version.
 
 List of minimal version of browser to use with Lizmap:
 
-| Lizmap | Firefox | Chrome | Edge |  IE             | Safari |
-|--------|---------|--------|------|-----------------|--------|
-| 3.1    | ?       | ?      | ?    | IE 11           | ?      |
-| 3.2    | ?       | ?      | ?    | IE 11           | ?      |
-| 3.3    | ?       | ?      | ?    | IE 11           | ?      |
-| 3.4    | 63      | 54     | 79   | unsupported     | 10.1   |
-| 3.5    | 63      | 54     | 79   | unsupported     | 10.1   |
+| Lizmap | Firefox | Chrome | Edge |  IE             | Safari | Opera | Reason |
+|--------|---------|--------|------|-----------------|--------|-------|--------|
+| 3.1    | ?       | ?      | ?    | IE 11           | ?      | ?     | ?      |
+| 3.2    | ?       | ?      | ?    | IE 11           | ?      | ?     | ?      |
+| 3.3    | ?       | ?      | ?    | IE 11           | ?      | ?     | ?      |
+| 3.4    | 63      | 54     | 79   | unsupported     | 10.1   | ?     | ?      |
+| 3.5    | 63      | 54     | 79   | unsupported     | 10.1   | ?     | ?      |
+| 3.6    | 74      | 80     | 80   | unsupported     | 13.1   | 67    | [Optional chaining (?.)](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Optional_chaining#browser_compatibility) |
 
