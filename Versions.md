@@ -7,9 +7,10 @@
 | 3.1    | No           | 07 March 2017 | 14 May 2019  |
 | 3.2    | No           | 19 Nov 2018   | 07 Dec 2020  |
 | 3.3    | No           | 2 Sep 2019    | 17 June 2021 |
-| 3.4    | Yes          | 18 Dec 2020   |              |
+| 3.4    | No           | 18 Dec 2020   | 09 Dec 2022  |
 | 3.5    | Yes          | 15 Dec 2021   |              |
-| 3.6    | Next version | EOM June 2022 |              |
+| 3.6    | Yes          | 09 Dec 2022   |              |
+| 3.7    | Next version | Soon :)       |              |
 
 ## QGIS Server and Desktop
 
