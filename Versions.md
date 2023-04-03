@@ -26,6 +26,7 @@ We **strongly** recommend to use the same version on the server **and** on the d
 | 3.4    | 3.4                  | 3.16                           |
 | 3.5    | 3.16                 | 3.22                           |
 | 3.6    | 3.16                 |                                |
+| 3.7    | 3.22                 |                                |
 
 ## PostgreSQL
 
