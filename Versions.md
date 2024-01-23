@@ -13,6 +13,22 @@
 | 3.7    | Yes          | 13 Dec 2023   |              |
 | 3.8    | Next version | In dev        |              |
 
+```mermaid
+gantt
+    title Lizmap
+    dateFormat  DD-MM-YYYY
+    axisFormat %y-%m
+    tickInterval 3month
+    section Versions
+    3.4           :a1, 18-12-2020, 2y
+    3.5           :a2, 15-12-2021, 20M
+    3.6           :a2, 09-12-2022, 14M
+    3.7           :a2, 31-10-2023, 9M
+    3.8           :a2, 30-04-2024, 9M
+    3.9           :a2, 31-10-2024, 9M
+    3.10          :a2, 30-04-2025, 9M
+```
+
 ## QGIS Server and Desktop
 
 We recommend using QGIS LTR version. You can follow the [QGIS Release schedule](https://www.qgis.org/en/site/getinvolved/development/roadmap.html#release-schedule).
