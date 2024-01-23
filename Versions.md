@@ -8,9 +8,10 @@
 | 3.2    | No           | 19 Nov 2018   | 07 Dec 2020  |
 | 3.3    | No           | 2 Sep 2019    | 17 June 2021 |
 | 3.4    | No           | 18 Dec 2020   | 09 Dec 2022  |
-| 3.5    | Yes          | 15 Dec 2021   |              |
+| 3.5    | No           | 15 Dec 2021   | 11 Nov 2023  |
 | 3.6    | Yes          | 09 Dec 2022   |              |
-| 3.7    | Next version | Soon :)       |              |
+| 3.7    | Yes          | 13 Dec 2023   |              |
+| 3.8    | Next version | In dev        |              |
 
 ## QGIS Server and Desktop
 
