@@ -68,4 +68,5 @@ List of minimal version of browser to use with Lizmap:
 | 3.4    | 63      | 54     | 79   | unsupported     | 10.1   | 41    | [Window.customElements](https://developer.mozilla.org/en-US/docs/Web/API/Window/customElements#browser_compatibility) |
 | 3.5    | 63      | 54     | 79   | unsupported     | 10.1   | 41    | [Window.customElements](https://developer.mozilla.org/en-US/docs/Web/API/Window/customElements#browser_compatibility) |
 | 3.6    | 74      | 80     | 80   | unsupported     | 13.1   | 67    | [Optional chaining (?.)](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Optional_chaining#browser_compatibility) |
+| 3.7    | 94      | 98     | 98   | unsupported     | 15.4   | 84    | [structuredClone() global function](https://developer.mozilla.org/en-US/docs/Web/API/structuredClone#browser_compatibility) |
 
