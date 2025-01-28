@@ -15,6 +15,8 @@
 | 3.9    | Yes          | In dev        |                 |             |
 | 3.10   | Yes          | In dev        |                 |             |
 
+### Diagram
+
 ```mermaid
 gantt
     title Lizmap
