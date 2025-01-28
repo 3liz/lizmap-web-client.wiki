@@ -9,9 +9,11 @@
 | 3.3    | No           | 2 Sep 2019    | 17 June 2021    |             |
 | 3.4    | No           | 18 Dec 2020   | 09 Dec 2022     |             |
 | 3.5    | No           | 15 Dec 2021   | 11 Nov 2023     |             |
-| 3.6    | Yes          | 09 Dec 2022   | April 2024      | August 2024 |
-| 3.7    | Yes          | 13 Dec 2023   |                 |             |
-| 3.8    | Next version | In dev        |                 |             |
+| 3.6    | No           | 09 Dec 2022   | April 2024      | August 2024 |
+| 3.7    | No           | 13 Dec 2023   | February 2025   | January 2025|
+| 3.8    | Yes          | 2 Sep 2024    |                 |             |
+| 3.9    | Yes          | In dev        |                 |             |
+| 3.10   | Yes          | In dev        |                 |             |
 
 ```mermaid
 gantt
