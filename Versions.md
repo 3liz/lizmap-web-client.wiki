@@ -2,18 +2,18 @@
 
 ## Lizmap Web Client
 
-| Lizmap | Maintained   | Released      | Active Support  | Security    |
-|--------|--------------| --------------|-----------------|-------------|
-| 3.1    | No           | 07 March 2017 | 14 May 2019     |             |
-| 3.2    | No           | 19 Nov 2018   | 07 Dec 2020     |             |
-| 3.3    | No           | 2 Sep 2019    | 17 June 2021    |             |
-| 3.4    | No           | 18 Dec 2020   | 09 Dec 2022     |             |
-| 3.5    | No           | 15 Dec 2021   | 11 Nov 2023     |             |
-| 3.6    | No           | 09 Dec 2022   | April 2024      | August 2024 |
-| 3.7    | No           | 13 Dec 2023   | February 2025   | January 2025|
-| 3.8    | Yes          | 2 Sep 2024    |                 |             |
-| 3.9    | Yes          | In dev        |                 |             |
-| 3.10   | Yes          | In dev        |                 |             |
+| Lizmap | Maintained   | Released      | End active Support | End security |
+|--------|--------------| --------------|--------------------|--------------|
+| 3.1    | No           | 07 March 2017 | 14 May 2019        |              |
+| 3.2    | No           | 19 Nov 2018   | 07 Dec 2020        |              |
+| 3.3    | No           | 2 Sep 2019    | 17 June 2021       |              |
+| 3.4    | No           | 18 Dec 2020   | 09 Dec 2022        |              |
+| 3.5    | No           | 15 Dec 2021   | 11 Nov 2023        |              |
+| 3.6    | No           | 09 Dec 2022   | April 2024         | August 2024  |
+| 3.7    | No           | 13 Dec 2023   | February 2025      | January 2025 |
+| 3.8    | Yes          | 2 Sep 2024    | September 2025     |              |
+| 3.9    | Yes          | 19 June 2025  |                    |              |
+| 3.10   | Yes          | In dev        |                    |              |
 
 ### Diagram
 
@@ -29,7 +29,7 @@ gantt
     3.6           :a2, 09-12-2022, 19M
     3.7           :a2, 31-10-2023, 13M
     3.8           :a2, 28-08-2024, 9M
-    3.9           :a2, 28-02-2025, 9M
+    3.9           :a2, 19-06-2025, 9M
     3.10          :a2, 28-08-2025, 9M
 ```
 
@@ -47,7 +47,6 @@ We **strongly** recommend to use the same version on the server **and** on the d
 | 3.4    | 3.4                  | 3.16                           |
 | 3.5    |                      | 3.22                           |
 | 3.6    |                      | 3.28                           |
-| 3.7    |                      |                                |
 
 Starting from Lizmap Web Client 3.5, the QGIS minimum version **required** is described in the [release page](https://github.com/3liz/lizmap-web-client/releases).
 
