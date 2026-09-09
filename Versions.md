@@ -47,8 +47,24 @@ We **strongly** recommend to use the same version on the server **and** on the d
 | 3.4    | 3.4                  | 3.16                           |
 | 3.5    |                      | 3.22                           |
 | 3.6    |                      | 3.28                           |
+| 3.7    | 3.22                 | 3.34                           |
+| 3.8    | 3.28                 | 3.40                           |
+| 3.9    | 3.34                 | 3.44                           |
 
 Starting from Lizmap Web Client 3.5, the QGIS minimum version **required** is described in the [release page](https://github.com/3liz/lizmap-web-client/releases).
+
+## PHP Version
+
+The PHP version compatible with Lizmap is based on the automatic testing process.
+
+
+| Lizmap | PHP minimum | PHP maximum |
+|--------|-------------|-------------|
+| 3.6    | 7.4         | 8.2         |
+| 3.7    | 7.4         | 8.3         |
+| 3.8    | 7.4         | 8.4         |
+| 3.9    | 8.1         | 8.5         |
+| 3.10   | 8.2         | 8.5         |
 
 ## PostgreSQL
 
