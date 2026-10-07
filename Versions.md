@@ -68,8 +68,20 @@ The PHP version compatible with Lizmap is based on the automatic testing process
 
 ## PostgreSQL
 
-PostgreSQL 12.0 broke QGIS 3.4, you should use at least 3.10.
-Lizmap 3.3.5 and 3.2.11 are working with PostgreSQL 13.
+Postgis 2 is not supported since Lizmap 3.6.
+These are versions we are using in tests and production. Higher Postgresql versions should work, but lower Postgresql versions may not work.
+
+| Lizmap | Tested Postgresql  | recommended minimal Postgis version |
+|--------|--------------------|-------------------------|
+| 3.6    | 11 to 14           |  3.0                    |
+| 3.7    | 11 to 15           |  3.0                    |
+| 3.8    | 14 to 17           |  3.5                    |
+| 3.9    | 14 to 17           |  3.5                    |
+| 3.10   | 15 to 18           |  3.6                    |
+
+For older versions:
+- PostgreSQL 12.0 broke QGIS 3.4, you should use at least Qgis 3.10.
+- Lizmap 3.3.5 and 3.2.11 are working with PostgreSQL 13.
 
 ## Web browsers
 
